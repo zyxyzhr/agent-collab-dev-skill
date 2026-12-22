@@ -4,7 +4,7 @@
 
 | ID | 任务 | 依赖 | 状态 | 负责人 | 分支 | 基准 | 证据或阻塞 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T-001 | 交付可独立复用的初始化 Skill | - | REVIEW | Codex | main | 403e37d | 12 项测试通过，待远端核验 |
+| T-001 | 交付可独立复用的初始化 Skill | - | DONE | Codex | main | 403e37d | 12 项测试通过，[交付提交](https://github.com/zyxyzhr/agent-collab-dev-skill/commit/ece68bbb373fdaf2c7c4b91e98afbb435e921931) 的 28 个文件均已核验 |
 
 ## 任务卡
 
