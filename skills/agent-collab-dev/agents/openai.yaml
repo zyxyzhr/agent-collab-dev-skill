@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent 协作与接力开发"
+  short_description: "从新仓库开始建立可核验的任务认领、进度记录、评审与交接流程"
+  default_prompt: "使用 $agent-collab-dev 为指定的 GitHub 仓库初始化多 Agent 协作结构，保留已有文件并核验结果。"
